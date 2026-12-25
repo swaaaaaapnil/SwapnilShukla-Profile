@@ -5,7 +5,7 @@ import ContactForm from "./components/ContactForm";
 const EMAIL = "swapnilshukla470@gmail.com";
 const GITHUB = "https://github.com/swaaaaaapnil";
 const LINKEDIN = "https://www.linkedin.com/in/swapnil--shukla/";
-const RESUME = "https://drive.google.com/file/d/1z7hzXG-fxlhm2wcJCLnWl5eXNXQ9IDn_/view?usp=sharing";
+const RESUME = "https://drive.google.com/file/d/1yjxFH8wLBdwn_39_qIOsc0uWo9eYApo2/view?usp=sharing";
 const FINORA = "https://finora-phi.vercel.app";
 const SKYLYNX = "https://skylynx.vercel.app";
 const SKETCHPAD = "https://sketchpad-blond.vercel.app";
